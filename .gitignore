@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Local outputs
+reports/figures/
+reports/tables/
+reports/runs/
+
+# EDA outputs (regenerate with scripts/run_eda.py)
+eda/plots/
+eda/csv/
+
+# Large/raw data (hybrid policy)
+data/google_trends/*.csv
+data/google_trends/*.txt
+data/raw/
+
+# Keep derived artifacts in-repo (do not ignore):
+!data/data_with_bsi.csv
+!data/merged_economic_behavioral_data.csv
+!data/merged_data_metadata.txt
+!data/walkforward_forecasts.csv
